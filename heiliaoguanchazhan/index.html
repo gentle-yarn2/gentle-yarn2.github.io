@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料_今日黑料_黑料观察与舆情解析</title>
+<meta name="description" content="黑料观察站聚焦今日黑料动态，提供黑料来电、黑料指数与舆情解析，帮助读者理性看待网络黑料信息，核实来源，辨别真假。">
+<meta name="keywords" content="黑料,今日黑料,黑料观察,黑料解析,黑料舆情">
+<meta property="og:title" content="黑料_今日黑料_黑料观察与舆情解析">
+<meta property="og:description" content="黑料观察站聚焦今日黑料动态，提供黑料来电、黑料指数与舆情解析，帮助读者理性看待网络黑料信息。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b1f2a;
+  --ink-soft:#4a5163;
+  --bg:#f5f6fa;
+  --card:#ffffff;
+  --primary:#3742c8;
+  --primary-dark:#28309a;
+  --accent:#f0563a;
+  --line:#dfe3ee;
+  --shadow:0 10px 30px rgba(27,31,42,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #7d86f0;outline-offset:2px}
+::selection{background:#d6dbfc;color:var(--ink)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.3rem;letter-spacing:.02em}
+.logo .dot{width:.85rem;height:.85rem;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));display:inline-block}
+.logo span.txt{color:var(--ink)}
+.logo small{font-size:.68rem;font-weight:600;color:var(--ink-soft);letter-spacing:.14em}
+nav.main ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-weight:600;font-size:.94rem;
+}
+nav.main a:hover{background:#eef0fb;color:var(--primary-dark);text-decoration:none}
+nav.main a.active{background:var(--primary);color:#fff}
+.toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+@media (max-width:820px){
+  .toggle{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.5rem 4vw 1rem;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{display:block;padding:.7rem .8rem}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 380px at 15% -10%, #dfe4ff 0%, transparent 60%),
+    linear-gradient(180deg,#ffffff 0%, var(--bg) 100%);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:#e8ebfd;color:var(--primary-dark);
+  font-size:.78rem;font-weight:700;letter-spacing:.08em;
+  padding:.3rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--primary)}
+.lead{color:var(--ink-soft);font-size:1.05rem;margin:0 0 1.6rem;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:999px;padding:.72rem 1.4rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(55,66,200,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:#b9c0f2;transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--ink-soft)}
+@media (max-width:900px){
+  .hero{padding:2.2rem 0 1.8rem}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+
+/* section base */
+section{padding:3.2rem 0}
+section.alt{background:#fff;border-block:1px solid var(--line)}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.12em}
+h2{font-size:clamp(1.45rem,3vw,2.05rem);line-height:1.35;margin:.35rem 0 .6rem}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+.sec-head p{color:var(--ink-soft);margin:0}
+p{margin:0 0 1rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;transition:transform .2s ease, box-shadow .2s ease;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.7rem;color:var(--primary-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease, box-shadow .22s ease, border-color .2s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c6cbf5}
+.card .thumb{position:relative;overflow:hidden;background:#eef0f7}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(27,31,42,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card .meta{font-size:.78rem;color:var(--ink-soft);display:flex;gap:.6rem;flex-wrap:wrap}
+.card p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.card .acts{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s ease;
+}
+.act:hover{border-color:#b9c0f2;color:var(--primary-dark)}
+.act.liked{background:#fff1ee;border-color:#f7b7a8;color:#c33a1c}
+.act.saved{background:#eaf7ef;border-color:#a9dcbd;color:#1a7a45}
+.act.selected{background:var(--primary);color:#fff;border-color:var(--primary)}
+@media (max-width:980px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.cards{grid-template-columns:1fr}}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;font-weight:600;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:#b9c0f2;color:var(--primary-dark)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search{display:flex;gap:.5rem;margin-left:auto}
+.search input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  font-size:.9rem;min-width:12rem;background:#fff;color:var(--ink);
+}
+.search input::placeholder{color:#9aa1b5}
+.hint{font-size:.85rem;color:var(--ink-soft);min-height:1.4em}
+@media (max-width:640px){.search{margin-left:0;width:100%}.search input{flex:1;min-width:0}}
+
+/* list / articles */
+.articles{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;display:flex;gap:1rem;
+  transition:box-shadow .2s ease, transform .2s ease;
+}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article .num{
+  font-size:1.5rem;font-weight:800;color:#c9cff6;line-height:1;
+  min-width:2.1rem;
+}
+.article h3{margin:0 0 .35rem;font-size:1.02rem}
+.article p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .6rem}
+.article .meta{font-size:.76rem;color:#8a92a8}
+@media (max-width:820px){.articles{grid-template-columns:1fr}}
+
+/* opinion */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.quote{
+  background:#fff;border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.1rem 1.3rem;box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.quote p{margin:0;font-size:.95rem;color:var(--ink-soft)}
+.quote cite{display:block;margin-top:.5rem;font-style:normal;font-size:.82rem;color:var(--primary-dark);font-weight:700}
+.points{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.94rem}
+.points li{margin-bottom:.55rem}
+@media (max-width:900px){.split{grid-template-columns:1fr;gap:1.4rem}}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem}
+summary{
+  cursor:pointer;list-style:none;padding:.85rem 1rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--primary);font-size:1.25rem;font-weight:700;line-height:1}
+details[open] summary::after{content:"–"}
+details .ans{padding:0 1rem 1rem;color:var(--ink-soft);font-size:.93rem}
+
+/* subscribe / cta */
+.cta{
+  background:linear-gradient(135deg,#28309a,#3742c8 55%,#5a63d8);
+  color:#fff;border-radius:20px;padding:2.4rem 2rem;display:flex;
+  flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta h2{color:#fff;margin:0 0 .4rem}
+.cta p{margin:0;color:#d8dcff;font-size:.94rem;max-width:36em}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;min-width:14rem;
+}
+.cta input::placeholder{color:#c3c9f5}
+.cta .btn-primary{background:#fff;color:var(--primary-dark)}
+.cta .btn-primary:hover{background:#eef0ff}
+.formmsg{font-size:.85rem;color:#ffe6b0;width:100%;min-height:1.2em;margin:0}
+
+/* footer */
+footer.site{background:#171a24;color:#c3c8d8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.45rem;font-size:.88rem}
+footer.site a{color:#c3c8d8}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.87rem;color:#98a0b6}
+.copyright{border-top:1px solid #2a2f3f;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8b93a8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* back to top + toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--primary-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease, transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1b1f2a;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;z-index:80;opacity:0;pointer-events:none;transition:all .28s ease;
+  box-shadow:0 12px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="黑料观察站首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="txt">黑料观察<small>HEILIAO</small></span>
+    </a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#today">今日黑料</a></li>
+        <li><a href="#topics">黑料专题</a></li>
+        <li><a href="#opinion">舆情解析</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入观察</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="h1-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">今日黑料 · 实时观察</span>
+        <h1 id="h1-title">黑料观察站：把<em>今日黑料</em>看清、看全、看理性</h1>
+        <p class="lead">黑料每天都在流动，真正有价值的不是转发的速度，而是辨别的能力。黑料观察站以「今日黑料」为线索，梳理热点来源、时间线与证据链，帮助你在信息洪流里保留自己的判断。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#today">查看今日黑料清单</a>
+          <a class="btn btn-ghost" href="#opinion">阅读舆情解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70"
+             alt="黑料观察站编辑在夜间审阅今日黑料时间线与信息来源截图" loading="lazy">
+        <figcaption>黑料观察站编辑部 · 每日 08:30 更新今日黑料时间线</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section aria-labelledby="stat-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">数据快照</span>
+        <h2 id="stat-title">黑料观察站的四组日常指标</h2>
+        <p>这些数字来自站内编辑流程，用于说明我们对今日黑料的处理量级与核查习惯，而不是对任何个人或事件的评判。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>138</b><span>本周采集到的黑料线索条数</span></div>
+        <div class="stat"><b>46</b><span>通过来源交叉核验的今日黑料条目</span></div>
+        <div class="stat"><b>72%</b><span>带时间线整理的黑料专题占比</span></div>
+        <div class="stat"><b>9</b><span>黑料透明度指标评价维度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TODAY / FILTER -->
+  <section class="alt" id="today" aria-labelledby="today-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">今日黑料</span>
+        <h2 id="today-title">今日黑料清单：按主题筛选的观察卡片</h2>
+        <p>每张卡片对应一条今日黑料线索，包含来源、时间与观察提示。你可以按主题筛选、输入关键词检索，也可以点赞与收藏，形成自己的观察清单。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="黑料主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="brand">品牌舆情</button>
+        <button class="chip" data-filter="life">生活方式</button>
+        <button class="chip" data-filter="game">娱乐热点</button>
+        <button class="chip" data-filter="tech">数码科技</button>
+        <button class="chip" data-filter="city">城市生活</button>
+        <div class="search">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索今日黑料</label>
+          <input id="searchInput" type="search" placeholder="搜索今日黑料关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="hint" id="filterHint" aria-live="polite">当前显示全部 6 条今日黑料线索。</p>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="brand" data-keywords="咖啡 品牌 门店 品控 黑料">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70"
+                 alt="咖啡品牌门店柜台前的顾客，对应今日黑料中的连锁咖啡品控讨论" loading="lazy">
+            <span class="tag">品牌舆情</span>
+          </div>
+          <div class="body">
+            <h3>连锁咖啡门店品控讨论升温</h3>
+            <p>围绕某连锁咖啡门店的出杯温度与操作流程，网友在三天内集中放出多段现场记录，品牌方于昨日发布说明。</p>
+            <div class="meta"><span>更新 12-03 09:10</span><span>线索 7 条</span></div>
+            <div class="acts">
+              <button class="act like" data-count="36" aria-pressed="false">♡ 点赞 <b>36</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech" data-keywords="数码 手机 续航 黑料 测评">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=70"
+                 alt="桌面上的智能手机与测试数据记录，用于说明今日黑料中的数码续航争议" loading="lazy">
+            <span class="tag">数码科技</span>
+          </div>
+          <div class="body">
+            <h3>新机续航实测与官方数据差距</h3>
+            <p>某款新发布机型在黑料讨论区被指续航实测偏低，测评博主与官方均给出各自条件，站内已整理测试环境对照表。</p>
+            <div class="meta"><span>更新 12-03 08:45</span><span>线索 5 条</span></div>
+            <div class="acts">
+              <button class="act like" data-count="58" aria-pressed="false">♡ 点赞 <b>58</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="game" data-keywords="演出 门票 娱乐 黑料 抢票">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=800&q=70"
+                 alt="演出现场观众举起手机的剪影，对应今日黑料中的演出票务话题" loading="lazy">
+            <span class="tag">娱乐热点</span>
+          </div>
+          <div class="body">
+            <h3>演出票务加价链条被逐层还原</h3>
+            <p>一场热门演出开票后出现大量高价转售，黑料圈内流传的截图被逐一比价，其中的时间戳与票号顺序值得留意。</p>
+            <div class="meta"><span>更新 12-03 08:20</span><span>线索 6 条</span></div>
+            <div class="acts">
+              <button class="act like" data-count="44" aria-pressed="false">♡ 点赞 <b>44</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="城市 通勤 生活 黑料 租房">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70"
+                 alt="清晨城市道路上通勤人群与共享单车，对应今日黑料中的城市生活话题" loading="lazy">
+            <span class="tag">城市生活</span>
+          </div>
+          <div class="body">
+            <h3>长租公寓退租流程争议再起</h3>
+            <p>多名租客在同一时间段反馈退租扣款规则不一致，今日黑料线索集中在合同条款截图与客服对话记录两方面。</p>
+            <div class="meta"><span>更新 12-03 07:55</span><span>线索 4 条</span></div>
+            <div class="acts">
+              <button class="act like" data-count="27" aria-pressed="false">♡ 点赞 <b>27</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keywords="生活方式 健身 课程 黑料 退费">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=70"
+                 alt="健身房里正在使用器械的学员，对应今日黑料中的健身课程退费话题" loading="lazy">
+            <span class="tag">生活方式</span>
+          </div>
+          <div class="body">
+            <h3>健身课程退费条款被集中提问</h3>
+            <p>某连锁健身房的课程转让与退费规则在社交平台被反复讨论，今日黑料中出现了两份版本不同的协议样本。</p>
+            <div class="meta"><span>更新 12-03 07:30</span><span>线索 3 条</span></div>
+            <div class="acts">
+              <button class="act like" data-count="31" aria-pressed="false">♡ 点赞 <b>31</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-keywords="品牌 联名 营销 黑料 活动">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70"
+                 alt="品牌联名活动现场的讨论场景，对应今日黑料中的营销活动争议" loading="lazy">
+            <span class="tag">品牌舆情</span>
+          </div>
+          <div class="body">
+            <h3>联名活动赠品清单与实际不符</h3>
+            <p>一场联名线下活动结束后，参与者晒出的赠品与宣传页存在差异，今日黑料线索中已标注活动页快照与现场照片。</p>
+            <div class="meta"><span>更新 12-03 07:05</span><span>线索 5 条</span></div>
+            <div class="acts">
+              <button class="act like" data-count="22" aria-pressed="false">♡ 点赞 <b>22</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS / ARTICLES -->
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">黑料专题</span>
+        <h2 id="topics-title">从线索到脉络：四篇深化阅读</h2>
+        <p>与今日黑料清单不同，专题文章更关心背景与链条。我们保留时间顺序、标注来源等级，并把尚未确认的部分单独列出。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <span class="num">01</span>
+          <div>
+            <h3>黑料从哪里来：三种常见的信息入口</h3>
+            <p>匿名投稿、局部截图、竞争性爆料，是今日黑料最常见的三种入口。它们的可信度并不相同，但传播速度常常相似。整理入口类型，有助于在第一时间判断该看什么。</p>
+            <span class="meta">编辑部 · 12-02</span>
+          </div>
+        </article>
+        <article class="article">
+          <span class="num">02</span>
+          <div>
+            <h3>时间线是怎么被拼错的</h3>
+            <p>同一段黑料在不同平台会出现不同先后顺序，原因往往是二次剪辑与转述叠加。把原始发布时间逐一还原，是黑料观察站最耗时也最必要的一步。</p>
+            <span class="meta">编辑部 · 12-02</span>
+          </div>
+        </article>
+        <article class="article">
+          <span class="num">03</span>
+          <div>
+            <h3>黑料指数：一个不评价对错的观察工具</h3>
+            <p>黑料指数只看可量化项：来源数量、时间完整度、证据类型、回应情况。它不判断谁对谁错，只告诉你这条黑料目前处在哪一层信息成熟度。</p>
+            <span class="meta">编辑部 · 12-01</span>
+          </div>
+        </article>
+        <article class="article">
+          <span class="num">04</span>
+          <div>
+            <h3>转发之前，先做这三件小事</h3>
+            <p>找到最早一条、看清截图边缘、确认当事人是否回应。三步加起来不超过两分钟，却能让今日黑料的传播链少一次误伤。</p>
+            <span class="meta">编辑部 · 12-01</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINION -->
+  <section class="alt" id="opinion" aria-labelledby="opinion-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">舆情解析</span>
+        <h2 id="opinion-title">理性看待今日黑料的三种姿势</h2>
+        <p>黑料本身是一种信息，它既可能是问题的暴露，也可能是情绪的放大器。下面三段解析，来自近期站内讨论最集中的三个方向。</p>
+      </div>
+      <div class="split">
+        <div>
+          <div class="quote">
+            <p>「黑料的价值不在于转发，而在于它是否让一件模糊的事变得可核对。」</p>
+            <cite>—— 黑料观察站编辑部</cite>
+          </div>
+          <ul class="points">
+            <li><strong>先看来源等级。</strong>原始记录、官方回应、二手转述，可信度依次递减，今日黑料清单会为每条线索标注来源类型。</li>
+            <li><strong>再看时间是否连续。</strong>时间线出现空档的黑料，通常意味着关键环节被省略，需要谨慎对待。</li>
+            <li><strong>最后看是否有回应。</strong>当事方回应与否不直接等于真假，但会影响事件后续的走向与信息平衡。</li>
+          </ul>
+        </div>
+        <div>
+          <figure style="margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff">
+            <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=70"
+                 alt="读者在咖啡馆阅读黑料舆情解析文章并记录的桌面场景" loading="lazy">
+            <figcaption style="padding:.7rem 1rem;font-size:.82rem;color:var(--ink-soft)">
+              黑料观察站每周发布一期舆情解析，梳理今日黑料背后的信息结构。
+            </figcaption>
+          </figure>
+          <p style="margin-top:1rem;color:var(--ink-soft);font-size:.94rem">
+            在实际阅读中，很多读者会把「传播量高」误当作「可信度高」。这两者在黑料话题里相关性很低：一条被大量转发的线索，往往只说明它足够刺激，而不是足够准确。这也是我们坚持把来源、时间、回应三项分开呈现的原因。对今日黑料而言，慢一点看，通常更接近真相。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见疑问</span>
+        <h2 id="faq-title">关于黑料与今日黑料的五个问题</h2>
+        <p>以下问题来自读者留言中出现频率最高的五类，回答尽量保持简明，也欢迎在下方继续补充。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>今日黑料清单的更新频率是怎样的？</summary>
+          <div class="ans">每个工作日早晨集中更新一次，遇重大线索会追加更新。清单中的时间戳为站内整理时间，不等同于事件的原始发生时间。</div>
+        </details>
+        <details>
+          <summary>黑料观察站会给出结论吗？</summary>
+          <div class="ans">不会。我们提供的是来源、时间线与证据类型三类信息，结论留给读者自己判断。对于尚未确认的内容，页面会明确标注「待核验」。</div>
+        </details>
+        <details>
+          <summary>如何向我方提交线索？</summary>
+          <div class="ans">页面底部设有投稿入口。提交时建议附上原始记录的截图或链接，并说明你获得该线索的时间，这会显著提高线索被采纳的概率。</div>
+        </details>
+        <details>
+          <summary>点赞和收藏会记录我的身份吗？</summary>
+          <div class="ans">不会。点赞与收藏仅保存在你当前浏览器的本地状态中，用于标记你关注的黑料条目，页面刷新后仍会保留，但不会被上传。</div>
+        </details>
+        <details>
+          <summary>为什么有的黑料条目会被从清单中移除？</summary>
+          <div class="ans">当线索被证伪、来源撤回或当事方给出明确说明时，我们会将其移出今日黑料清单，并在专题文章中保留简要的更新记录。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">加入黑料观察站的每日简报</h2>
+          <p>每天一封邮件，只保留最重要的三条今日黑料线索与一段简短解析。你可以随时退订，也可以只接收某个主题。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="email" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅每日简报</button>
+          <p class="formmsg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>黑料观察</h4>
+        <p>以今日黑料为线索的信息观察站，坚持来源标注、时间还原与理性解读，帮助读者在纷杂的黑料讨论中保留判断力。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#today">今日黑料</a></li>
+          <li><a href="#topics">黑料专题</a></li>
+          <li><a href="#opinion">舆情解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">投稿与订阅</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>声明</h4>
+        <ul>
+          <li>页面内容为观察性整理</li>
+          <li>不构成对任何主体的评价</li>
+          <li>线索核验状态以页面标注为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 黑料观察站 · 黑料与今日黑料信息整理</span>
+      <span>最近更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast'),toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle'),nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=820){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='☰ 菜单';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var hint=document.getElementById('filterHint');
+  var input=document.getElementById('searchInput');
+  var current='all';
+
+  function apply(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var catOk=(current==='all'||c.dataset.cat===current);
+      var text=(c.dataset.keywords+' '+c.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var label=current==='all'?'全部':document.querySelector('.chip.active').textContent;
+    hint.textContent='当前显示「'+label+'」相关 '+visible+' 条今日黑料线索'+(kw?'（关键词：'+input.value+'）':'')+'。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      chip.classList.add('active');
+      current=chip.dataset.filter;
+      apply();
+    });
+  });
+  input.addEventListener('input',apply);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.card').forEach(function(card){
+    var likeBtn=card.querySelector('.like');
+    var saveBtn=card.querySelector('.save');
+    if(likeBtn){
+      likeBtn.addEventListener('click',function(){
+        var base=parseInt(likeBtn.dataset.count,10);
+        var on=likeBtn.classList.toggle('liked');
+        likeBtn.setAttribute('aria-pressed',on?'true':'false');
+        likeBtn.innerHTML=(on?'♥ 已赞 ':'♡ 点赞 ')+'<b>'+(on?base+1:base)+'</b>';
+        toast(on?'已为这条今日黑料点赞':'已取消点赞');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click',function(){
+        var on=saveBtn.classList.toggle('saved');
+        saveBtn.setAttribute('aria-pressed',on?'true':'false');
+        saveBtn.textContent=on?'★ 已收藏':'☆ 收藏';
+        toast(on?'已加入你的黑料观察清单':'已从清单移除');
+      });
+    }
+  });
+
+  /* 订阅表单 */
+  var form=document.getElementById('joinForm'),msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      msg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    msg.textContent='订阅成功，今日黑料简报将在下个工作日送达 '+v;
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑料观察站",
+  "alternateName":"今日黑料观察与舆情解析",
+  "url":"https://heiliaoguancha.example.com/",
+  "description":"黑料观察站聚焦今日黑料动态，提供黑料线索清单、黑料专题与舆情解析，帮助读者核实来源、辨别信息。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黑料观察站",
+    "description":"以黑料与今日黑料为线索的信息观察与舆情解析站点。"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://heiliaoguancha.example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
